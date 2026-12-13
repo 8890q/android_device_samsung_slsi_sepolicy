@@ -189,3 +189,5 @@
 /(vendor|system/vendor)/bin/hw/vendor\.samsung_slsi\.hardware\.tetheroffload@[0-9]\.[0-9]-service                  u:object_r:hal_tetheroffload_default_exec:s0
 
 /(vendor|system/vendor)/firmware(/.*)?       u:object_r:vendor_firmware_file:s0
+
+/(vendor|system/vendor)/bin/hw/android\.hardware\.radio-service\.samsung u:object_r:rild_exec:s0
